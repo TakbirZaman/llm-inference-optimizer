@@ -1,6 +1,11 @@
 MIT License
 
-Copyright (c) 2026 Takbir Zaman Bhuiyan (@TakbirZaman)
+Copyright (c) 2026 Kyle Durepos (mojomast) — original "inference-optimizer" skill
+Copyright (c) 2026 Takbir Zaman Bhuiyan (@TakbirZaman) — repackaging, install tooling, fixes
+
+The original work is part of https://github.com/mojomast/open-higgsfield-skills and is
+reused here under the MIT licence below. Both copyright notices are retained, as the
+licence requires.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

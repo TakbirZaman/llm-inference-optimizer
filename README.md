@@ -8,7 +8,7 @@ An agent skill that audits your hardware, plans one-variable-at-a-time experimen
 /llm-inference-optimizer "this 7B model OOMs on my 16 GB GPU — make it fit without wrecking quality"
 ```
 
-> **Status: v1.0.** The workflow, references and scripts were authored for this skill and validated statically (frontmatter, compile, argument handling). The benchmark protocol is designed to be re-run by you on your own hardware: **no benchmark numbers ship with this repo**, because numbers from someone else's GPU are not evidence about yours. Run it and you get your own.
+> **Status: v1.0 of this edition.** The workflow, the reference files and both scripts come from Kyle Durepos's `inference-optimizer` skill (see [Credits](CREDITS.md)); this edition renames, documents, packages and fixes it, and was checked statically (frontmatter, compile, argument handling). The protocol is designed to be re-run by you on your own hardware: **no benchmark numbers ship with this repo**, because numbers from someone else's GPU are not evidence about yours. Run it and you get your own.
 
 ## Why measure instead of copy a tutorial
 
@@ -87,4 +87,6 @@ scripts/
 
 ## Licence and credits
 
-MIT — see [`LICENSE`](LICENSE). Author and provenance notes in [`CREDITS.md`](CREDITS.md). No third-party code or benchmark data is bundled; the models you audit are licensed by their own publishers.
+MIT. **Original author: Kyle Durepos ([@mojomast](https://github.com/mojomast))**, from the `inference-optimizer` skill in [open-higgsfield-skills](https://github.com/mojomast/open-higgsfield-skills) — that is where the workflow, references and benchmark protocol come from. Repackaged and documented by [@TakbirZaman](https://github.com/TakbirZaman), 2026.
+
+See [`CREDITS.md`](CREDITS.md) for the full provenance and the list of changes in this edition, and [`LICENSE`](LICENSE) for both copyright notices. No third-party code or benchmark data is bundled; the models you audit are licensed by their own publishers.

@@ -7,6 +7,7 @@ description: Audits, benchmarks, and optimizes LLM inference using Flash Attenti
 
 <!-- MIT License. Copyright (c) 2026 Takbir Zaman Bhuiyan (@TakbirZaman). -->
 <!-- Credits and provenance: see CREDITS.md. No third-party code or benchmark data is bundled. -->
+<!-- Takes the "inference-optimizer" skill from Kyle Durepos (@mojomast) as its starting point; see CREDITS.md. -->
 
 ## Mission
 
